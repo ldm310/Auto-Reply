@@ -1,15 +1,17 @@
 {
+  "name": "auto-reply-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "사용자의 메시지와 상황을 분석해 적절한 답장을 추천하고 문장을 다듬는 AI 커뮤니케이션 도우미",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
-  "dependencies": {
-    "@vitejs/plugin-react": "latest",
-    "vite": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "lucide-react": "latest"
-  },
-  "devDependencies": {}
+    "dev": "echo \"아직 실행 가능한 애플리케이션이 없습니다.\"",
+    "build": "echo \"아직 빌드할 애플리케이션이 없습니다.\"",
+    "test": "echo \"아직 실행할 테스트가 없습니다.\"",
+    "lint": "echo \"아직 실행할 린트 설정이 없습니다.\"",
+    "format": "echo \"아직 실행할 포맷 설정이 없습니다.\""
+  }
 }
